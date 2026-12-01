@@ -30,7 +30,7 @@ import time
 
 HOME = pathlib.Path.home()
 RECEIPTS = pathlib.Path(os.environ.get("AGY_RECEIPTS") or (HOME / ".claude" / "state" / "copy-judge" / "agy-receipts.jsonl"))
-MODEL = "gemini-3.8-flash-low"
+MODEL = "gemini-4-hydrogen-low"
 CLAUDE_MODEL = "claude-sonnet-5-5"
 TIMEOUT = 240
 ARG_LIMIT = 150_000   # bytes; macOS refuses a single argument much bigger than this

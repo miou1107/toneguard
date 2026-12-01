@@ -1,5 +1,11 @@
 # 變更紀錄
 
+## 2026-12-01　agy 拿掉 Gemini 3.8 Flash，送審用詞和文案判官改用 gemini-4-hydrogen-low
+
+12/1 agy 更新到 1.5.20 之後，`gemini-3.8-flash-low` 已經不在模型清單裡，送審用詞和文案判官一呼叫就失敗。
+兩支程式的 `MODEL` 改成 `gemini-4-hydrogen-low`，這是 agy 目前回得最快的模型，回一句話約 5 秒。
+以後 agy 再換模型，跑 `agy -p x --model nope` 會列出目前可用的模型。
+
 ## 2026-11-17　指令裡有 toneguard 這個字，送出去的中文照樣要檢查
 
 AI 加 `/toneguard-off` 開關的時候，查出一個原本就有的漏洞。

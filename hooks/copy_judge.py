@@ -37,7 +37,7 @@ MIN_ZH = 120          # 短句交給查表那一關就夠，不值得等一次�
 TIMEOUT = 150
 # 釘住模型，不要用 agy 自己的預設。預設可能是比較重的那一級，一次考試幾百題就很貴。
 # 2026-10-03 跑一輪基準線把額度用光，Vin 說「之後應該你改用輕量一點模型就可以少花一點」。
-MODEL = "gemini-3.8-flash-low"
+MODEL = "gemini-4-hydrogen-low"
 # agy 的額度用完的時候，換成問 Claude。用的是 Vin 自己訂的那份額度，
 # 跟他跟我講話用的是同一份，所以平常不開，只有考試的時候由 judge_exam.py 開。
 # 開法：環境變數 COPY_JUDGE_BACKEND=claude
